@@ -4,7 +4,7 @@ FindIP builds developer-friendly IP intelligence tools for geolocation, VPN and 
 
 ## FindIP Shield
 
-FindIP Shield adds visitor risk intelligence to a website with one JavaScript SDK. It reports network signals such as VPN, proxy, Tor, relay, hosting, datacenter, and malicious-IP activity without collecting form values.
+FindIP Shield adds visitor risk intelligence to a website with one JavaScript SDK. It reports network signals such as VPN, proxy, Tor, relay, and malicious-IP activity without collecting form values.
 
 [![A sample sign-up arrives through a VPN. FindIP Shield shows the reasons behind its risk score, follows the session across networks, and records what the page did](https://raw.githubusercontent.com/findip-net/.github/main/profile/media/shield-signup-insight-teaser.gif)](https://www.findip.net/assets/videos/shield-signup-insight.mp4)
 
